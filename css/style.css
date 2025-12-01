@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: rgba(52, 52, 52, 1);
+}
+
+.container {
+    width: 75%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.text {
+    margin: 30px;
+}
+
+.text a {
+    color: #ffffff;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 3rem;
+    text-transform: uppercase;
+    transition: transform 0.5s ease-in-out;
+}
+
+.text a:hover {
+    transform: scale(1.2);
+    border-bottom: 5px solid rgba(110, 110, 110, 1);
+
+}
+
+.name {
+    margin: 0 auto;
+    width: 530px;
+    height: 106px;
+    background-size: cover;
+    transition: background-image 0.5s ease-in-out;
+}
+
+.name--white {
+    background-image: url("../images/namewhite.svg");
+}
+
+.name--red {
+    background-image: url("../images/namered.svg");
+}
+
+.name--blue {
+    background-image: url("../images/nameblue.svg");
+}
+
+.name--green {
+    background-image: url("../images/namegreen.svg");
+}
+
+.name--yellow {
+    background-image: url("../images/nameyellow.svg");
+}
